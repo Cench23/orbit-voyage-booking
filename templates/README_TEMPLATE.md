@@ -20,11 +20,11 @@
 | Rank | Feature | Priority | Reason | Status |
 |---|---|---|---|---|
 | | Import existing booking data (CSV) | | | |
-| | Suggest alternative launch dates | | | |
-| | Search and filter bookings (admin) | | | |
-| | Easy-to-fill booking form | | | |
-| | Exciting web design | | | |
-| | Countdown until launch | | | |
+| | Automatically suggest alternative launch dates | | | |
+| | Search and filter bookings on an admin screen | | | |
+| | A booking form that is easy to fill in | | | |
+| | An exciting web design | | | |
+| | Countdown display until launch | | | |
 | | 3D seat map | | | |
 | | Multi-language support | | | |
 | | Sales dashboard | | | |

@@ -6,9 +6,8 @@ A booking is accepted only if **every** passenger meets all of the following con
 
 | Condition | Rule |
 |---|---|
-| Age | Between 12 and 75 years old (inclusive) on the launch date |
+| Age | On the launch date, the passenger has had their 12th birthday and has not yet had their 76th birthday (in other words, 12 to 75 years old). Use the launch date in UTC |
 | Number of passengers | 1 to 6 passengers per booking |
-| Health self-declaration | Every passenger must answer "None" or "Chronic illness" |
 
 If any passenger does not meet a condition, reject the whole booking and tell the customer why.
 
@@ -22,9 +21,8 @@ If any passenger answers "Chronic illness", accept the booking but set its statu
 
 | 条件 | ルール |
 |---|---|
-| 年齢 | 打ち上げ日時点で12歳以上75歳以下 |
+| 年齢 | 打ち上げ日時点で、12歳の誕生日を迎えていて、76歳の誕生日をまだ迎えていない（つまり12歳以上75歳以下）。打ち上げ日は UTC の日付で数える |
 | 人数 | 1件の予約につき1〜6名 |
-| 健康の自己申告 | 搭乗者全員が「なし」か「持病あり」のどちらかを回答している |
 
 1名でも条件を満たさない場合は、予約全体を受け付けず、理由をお客様に伝えてください。
 
