@@ -66,6 +66,10 @@ You do not need to spend time on the following. Use that time on your top-priori
 - Make your app start with `docker compose up` only.
 - Avoid complex frameworks and setups that take time to install.
 
+### Screen language
+
+- The screens of your app should be in English.
+
 ### Provided files
 
 | Path | Content |
@@ -152,6 +156,10 @@ Commit as you work. We also look at your commit history.
 
 - `docker compose up` だけで起動できるようにしてください。
 - 複雑なフレームワークや、インストールに手間のかかる構成は避けてください。
+
+### 画面の言語
+
+- 画面の言語は英語にしてください。
 
 ### 配布物
 
