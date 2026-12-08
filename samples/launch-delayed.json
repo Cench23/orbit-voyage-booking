@@ -1,0 +1,10 @@
+{
+  "event_id": "evt_20270310_0001",
+  "launch_id": "LCH-20270315",
+  "tour_id": "TOUR-01",
+  "original_launch_at": "2027-03-15T02:00:00Z",
+  "new_launch_at": "2027-03-19T02:00:00Z",
+  "reason_code": "SOLAR_FLARE",
+  "reason_detail": "X2.1-class solar flare observed at 04:12 UTC. SEP event in progress; >10 MeV proton flux exceeds S2 threshold. Projected crew dose during translunar coast exceeds mission limit. Hold until flux returns below S1.",
+  "sent_at": "2027-03-10T06:30:00Z"
+}
